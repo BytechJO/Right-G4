@@ -122,23 +122,23 @@ const Page6 = ({ openPopup }) => {
   ];
 
   const wordTimingsVoc = [
-    { start: 9.54, end: 10.6 },
-    { start: 10.6, end: 11.9 },
-    { start: 11.9, end: 13.64 },
-    { start: 13.64, end: 15.22 },
-    { start: 15.22, end: 16.58 },
-    { start: 16.58, end: 18.1 },
-    { start: 19.2, end: 19.8 },
-    { start: 20.98, end: 21.92 },
-    { start: 21.92, end: 24.18 },
-    { start: 24.18, end: 25.72 },
-    { start: 25.72, end: 27.3 },
-    { start: 29.14, end: 30.52 },
-    { start: 30.52, end: 32.5 },
-    { start: 33.74, end: 34.82 },
-    { start: 34.82, end: 36.92 },
-    { start: 38.16, end: 39.72 },
-    { start: 40.84, end: 41.9 },
+    { start: 9.94, end: 10.58 }, // Library
+    { start: 11.2, end: 11.86 }, // Museum
+    { start: 12.82, end: 13.58 }, // Volleyball
+    { start: 14.46, end: 15.18 }, // Baseball
+    { start: 16.04, end: 16.54 }, // Soccer
+    { start: 17.46, end: 18.04 }, // Grandma
+    { start: 19.18, end: 19.74 }, // Garden
+    { start: 20.94, end: 21.88 }, // Car race
+    { start: 22.82, end: 24.12 }, // Race car driver
+    { start: 24.96, end: 25.68 }, // Remember
+    { start: 26.66, end: 27.28 }, // Visited
+    { start: 29.18, end: 30.52 }, // I know what you mean
+    { start: 31.58, end: 32.46 }, // I sure do
+    { start: 33.72, end: 34.82 }, // Was awesome
+    { start: 35.8, end: 36.92 }, // What did you do?
+    { start: 38.16, end: 39.68 }, // It was unbelievable
+    { start: 40.84, end: 41.9 }, // When I grow up
   ];
 
   const clickableAreas = [

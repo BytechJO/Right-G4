@@ -121,21 +121,21 @@ const Page6 = ({ openPopup }) => {
   ];
 
   const wordTimingsVoc = [
-    { start: 8.96, end: 10.22 },
-    { start: 10.22, end: 11.92 },
-    { start: 11.92, end: 14.22 },
-    { start: 14.22, end: 14.64 },
-    { start: 14.64, end: 16.04 },
-    { start: 17.06, end: 17.56 },
-    { start: 17.56, end: 19.06 },
-    { start: 19.06, end: 21.52 },
-    { start: 21.52, end: 22.72 },
-    { start: 22.72, end: 24.42 },
-    { start: 25.58, end: 26.6 },
-    { start: 27.9, end: 28.46 },
-    { start: 29.88, end: 31.0 },
-    { start: 32.18, end: 32.72 },
-    { start: 34.02, end: 35.12 },
+    { start: 9.66, end: 10.18 }, // Chores
+    { start: 10.96, end: 11.88 }, // Video games
+    { start: 12.66, end: 13.26 }, // Tomorrow
+    { start: 14.2, end: 14.6 }, // Room
+    { start: 15.64, end: 15.98 }, // Hour
+    { start: 17.04, end: 17.5 }, // Call
+    { start: 18.46, end: 19.02 }, // Bored
+    { start: 20.0, end: 20.56 }, // Finished
+    { start: 21.5, end: 22.06 }, // Together
+    { start: 22.7, end: 24.4 }, // Can you come over to my house?
+    { start: 25.54, end: 26.58 }, // No problem
+    { start: 27.9, end: 28.44 }, // Oh, well
+    { start: 29.86, end: 30.98 }, // Thanks anyway
+    { start: 32.159, end: 32.72 }, // What's up?
+    { start: 34.0, end: 35.12 }, // I'm really sorry
   ];
 
   const clickableAreas = [

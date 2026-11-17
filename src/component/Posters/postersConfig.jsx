@@ -20,9 +20,9 @@ import page19Img from "../../assets/imgs/pages/G4 Poster/G4 Poster_Page_19.png";
 import page20Img from "../../assets/imgs/pages/G4 Poster/G4 Poster_Page_20.png";
 
 import mainSound1 from "../../assets/audio/ClassBook/Grade 4/cd1pg4-conversation-adult-lady-t_1cApuaJF.mp3";
-import mainSound2 from "../../assets/audio/ClassBook/Grade 4/cd1pg4-conversation-adult-lady-t_1cApuaJF.mp3";
+import mainSound2 from "../../assets/audio/ClassBook/Grade 4/cd6pg10-conversation-adult-lady_1yUntrwQ.mp3";
 import mainSound3 from "../../assets/audio/ClassBook/Grade 4/cd14pg22-conversation-adult-lady-t_zVHgP3JT.mp3";
-import mainSound4 from "../../assets/audio/ClassBook/Grade 4/cd1pg4-conversation-adult-lady-t_1cApuaJF.mp3";
+import mainSound4 from "../../assets/audio/ClassBook/Grade 4/cd19pg28-conversation-adult-lady_UGSiFbok.mp3";
 import mainSound5 from "../../assets/audio/ClassBook/Grade 4/cd26pg40-conversation-adult-lady_0K74omuM.mp3";
 import mainSound6 from "../../assets/audio/ClassBook/Grade 4/cd31pg46-conversation-adult-lady_r9sdpxTK.mp3";
 import mainSound7 from "../../assets/audio/ClassBook/Grade 4/cd36pg58-conversation-adult-lady_dViJPDTz.mp3";
@@ -129,7 +129,7 @@ export const postersConfigs = {
         y1: 18,
         x2: 47.63,
         y2: 24.6,
-        slice: { startFrom: 10.5, stopAt:15 },
+        slice: { startFrom: 10.5, stopAt: 15 },
       },
       {
         x1: 11,
@@ -157,28 +157,28 @@ export const postersConfigs = {
         y1: 19.9,
         x2: 69.6,
         y2: 26.5,
-        slice: { startFrom: 39.02, stopAt: 41.5 },
+        slice: { startFrom: 28.0, stopAt: 31.4 },
       },
       {
         x1: 54,
         y1: 42.8,
         x2: 85.85,
         y2: 50.1,
-        slice: { startFrom: 42.5, stopAt: 48.5 },
+        slice: { startFrom: 31.8, stopAt: 38.8 },
       },
       {
         x1: 15,
         y1: 53.8,
         x2: 34.5,
         y2: 60.3,
-        slice: { startFrom: 28.0, stopAt: 31.4 },
+        slice: { startFrom: 39.02, stopAt: 41.5 },
       },
       {
         x1: 14.3,
         y1: 85.8,
         x2: 47.8,
         y2: 93.3,
-        slice: { startFrom: 31.8, stopAt: 38.8 },
+        slice: { startFrom: 42.5, stopAt: 48.5 },
       },
       {
         x1: 50.8,
@@ -225,23 +225,23 @@ export const postersConfigs = {
       { start: 32.94, end: 37.16, text: "After all. Of course. At least." },
     ],
     wordTimings: [
-    { start: 10.18, end: 10.80 },
-    { start: 10.80, end: 12.20 },
-    { start: 12.20, end: 13.66 },
-    { start: 13.66, end: 15.16 },
-    { start: 15.16, end: 16.64 },
-    { start: 16.64, end: 18.04 },
-    { start: 18.04, end: 19.68 },
-    { start: 19.68, end: 21.96 },
-    { start: 21.96, end: 22.36 },
-    { start: 22.36, end: 23.84 },
-    { start: 25.10, end: 26.22 },
-    { start: 27.30, end: 28.10 },
-    { start: 29.22, end: 29.80 },
-    { start: 30.94, end: 31.78 },
-    { start: 32.94, end: 33.78 },
-    { start: 33.78, end: 35.50 },
-    { start: 35.50, end: 37.16 },
+      { start: 10.16, end: 10.76 }, // Robot
+      { start: 11.44, end: 12.18 }, // Buildings
+      { start: 12.8, end: 13.62 }, // Machines
+      { start: 14.46, end: 15.14 }, // Homework
+      { start: 16.0, end: 16.58 }, // Rooms
+      { start: 17.5, end: 18.0 }, // Build
+      { start: 18.94, end: 19.6 }, // Drive
+      { start: 20.5, end: 20.98 }, // Learn
+      { start: 21.94, end: 22.3 }, // Think
+      { start: 23.26, end: 23.84 }, // Clean
+      { start: 25.1, end: 26.16 }, // I like your
+      { start: 27.28, end: 28.1 }, // Like what?
+      { start: 29.2, end: 29.78 }, // Thanks
+      { start: 30.92, end: 31.78 }, // Won't mind
+      { start: 32.94, end: 33.76 }, // After all
+      { start: 34.6, end: 35.48 }, // Of course
+      { start: 36.32, end: 37.18 }, // At least
     ],
     words: [
       "robot",
@@ -272,134 +272,120 @@ export const postersConfigs = {
     videoFile: videoFile2,
     captions: [
       {
-        start: 0,
-        end: 6.6,
-        text: "Page four conversation. Listen and read, then say.",
+        start: 0.78,
+        end: 5.84,
+        text: "Page ten. Conversation. Listen and read, then say.",
       },
       {
-        start: 6.6,
-        end: 10.5,
-        text: "Look at my new robot, Sarah. His name is Botboy.",
+        start: 7.28,
+        end: 11.86,
+        text: "Wow, that's the Statue of Liberty. We are really here in New York City.",
       },
       {
-        start: 10.5,
-        end: 15.0,
-        text: "Hello, Botboy. I like your robot, Hansel.",
+        start: 13.0,
+        end: 17.28,
+        text: "I know. It's amazing. Are you going to take a picture, Harley?",
       },
       {
-        start: 15.0,
-        end: 19,
-        text: "Thanks, Sarah. Robots will do many things in the future.",
-      },
-      { start: 19, end: 19.74, text: "Like what?" },
-      {
-        start: 20.82,
-        end: 28,
-        text: "Robots will build buildings. They will drive firetrucks. They will do lots of things.",
+        start: 18.36,
+        end: 24.22,
+        text: "I sure am. You two stand over there while I take a picture of you both. Say cheese.",
       },
       {
-        start: 28,
-        end: 31.4,
-        text: "The robots will have a lot of work to do.",
+        start: 25.26,
+        end: 30.16,
+        text: "I'm really enjoying this trip. Where are you going to go next summer, Helen?",
       },
       {
-        start: 31.8,
-        end: 38.8,
-        text: "Yes, but they won't mind. Robots don't get tired. They're machines after all.",
+        start: 30.9,
+        end: 33.0,
+        text: "I'm going to visit Japan for a week.",
       },
       {
-        start: 39.02,
-        end: 41.5,
-        text: "Do you think robots will do our homework?",
+        start: 33.56,
+        end: 38.06,
+        text: "How about you, Stella? Are you still going to Australia next summer?",
       },
       {
-        start: 42.5,
-        end: 48.5,
-        text: "Of course. We won't have to do homework anymore. The robots will do it for us.",
+        start: 38.98,
+        end: 50.06,
+        text: "Yes, we're still going next summer. I want to see the kangaroos. I can't wait. I'm going to take lots of pictures to bring back for all of you to see.",
       },
       {
-        start: 48.98,
-        end: 52.8,
-        text: "How will we learn? We must do our homework.",
+        start: 50.82,
+        end: 53.08,
+        text: "It sounds like it's going to be a nice trip.",
       },
       {
-        start: 52.8,
-        end: 58.74,
-        text: "Oh, I didn't think about that. You're right. Well, at least they will clean our rooms.",
+        start: 54.06,
+        end: 58.8,
+        text: "Look, the Statue of Liberty is so tall. I can't believe it.",
       },
     ],
+
     clickableAreas: [
-      // 1: l=12   t=14.2 w=18.4 h=10.7
       {
         x1: 12,
         y1: 14.2,
         x2: 30.4,
         y2: 24.9,
-        slice: { startFrom: 6.6, stopAt: 10.5 },
+        slice: { startFrom: 7.28, stopAt: 11.86 },
       },
-      // 2: l=39.5  t=19.7 w=9    h=20.2
       {
         x1: 39.5,
         y1: 19.7,
         x2: 48.5,
         y2: 39.9,
-        slice: { startFrom: 10.5, stopAt: 15.0 },
+        slice: { startFrom: 13.0, stopAt: 17.28 },
       },
-      // 3: l=12.5  t=43.8 w=34.2 h=7.8
       {
         x1: 12.5,
         y1: 43.8,
         x2: 46.7,
         y2: 51.6,
-        slice: { startFrom: 15.0, stopAt: 19.0 },
+        slice: { startFrom: 18.36, stopAt: 24.22 },
       },
-      // 4: l=53.9  t=9.8  w=15.9 h=12.3
       {
         x1: 53.9,
         y1: 9.8,
         x2: 69.8,
         y2: 22.1,
-        slice: { startFrom: 39.02, stopAt: 41.5 },
+        slice: { startFrom: 25.26, stopAt: 30.16 },
       },
-      // 5: l=70.9  t=41.6 w=14   h=6.4
       {
         x1: 70.9,
         y1: 41.6,
         x2: 84.9,
         y2: 48.0,
-        slice: { startFrom: 42.5, stopAt: 48.5 },
+        slice: { startFrom: 30.9, stopAt: 33.0 },
       },
-      // 6: l=13.1  t=57.7 w=23.6 h=9
       {
         x1: 13.1,
         y1: 57.7,
         x2: 36.7,
         y2: 66.7,
-        slice: { startFrom: 20.82, stopAt: 28.0 },
+        slice: { startFrom: 33.56, stopAt: 38.06 },
       },
-      // 7: l=10.37 t=85.2 w=39.2 h=9.6
       {
         x1: 10.37,
         y1: 85.2,
         x2: 49.57,
         y2: 94.8,
-        slice: { startFrom: 28.0, stopAt: 31.4 },
+        slice: { startFrom: 38.98, stopAt: 50.06 },
       },
-      // 8: l=57.6  t=57.2 w=19.2 h=6.8
       {
         x1: 57.6,
         y1: 57.2,
         x2: 76.8,
         y2: 64.0,
-        slice: { startFrom: 31.8, stopAt: 38.8 },
+        slice: { startFrom: 50.82, stopAt: 53.08 },
       },
-      // 9: l=52.127 t=87.1 w=33.1 h=7.2
       {
         x1: 52.127,
         y1: 87.1,
         x2: 85.227,
         y2: 94.3,
-        slice: { startFrom: 48.98, stopAt: 52.8 },
+        slice: { startFrom: 54.06, stopAt: 58.8 },
       },
     ],
   },
@@ -433,22 +419,22 @@ export const postersConfigs = {
       { start: 36.86, end: 38.18, text: "I can't believe it!" },
     ],
     wordTimings: [
-      { start: 10.46, end: 12.22 },
-      { start: 12.22, end: 14.12 },
-      { start: 14.12, end: 15.4 },
-      { start: 15.4, end: 16.62 },
-      { start: 16.62, end: 18.12 },
-      { start: 18.12, end: 19.64 },
-      { start: 19.64, end: 21.0 },
-      { start: 21.0, end: 22.88 },
-      { start: 22.88, end: 24.68 },
-      { start: 24.68, end: 26.22 },
-      { start: 27.54, end: 28.08 },
-      { start: 28.08, end: 29.92 },
-      { start: 29.92, end: 31.92 },
-      { start: 31.92, end: 33.96 },
-      { start: 33.96, end: 35.78 },
-      { start: 36.86, end: 38.18 },
+      { start: 10.9, end: 12.16 }, // Statue of Liberty
+      { start: 13.0, end: 14.08 }, // New York City
+      { start: 14.84, end: 15.34 }, // Picture
+      { start: 16.14, end: 16.52 }, // Summer
+      { start: 17.4, end: 18.06 }, // Japan
+      { start: 19.06, end: 19.54 }, // Visit
+      { start: 20.58, end: 20.92 }, // Week
+      { start: 21.96, end: 22.78 }, // Australia
+      { start: 23.66, end: 24.64 }, // Kangaroos
+      { start: 25.42, end: 26.18 }, // Believe
+      { start: 27.58, end: 28.06 }, // I know
+      { start: 29.04, end: 29.92 }, // I sure am
+      { start: 30.9, end: 31.9 }, // Say cheese
+      { start: 32.78, end: 33.94 }, // Really enjoying
+      { start: 34.94, end: 35.78 }, // How about you
+      { start: 36.88, end: 38.2 }, // I can't believe it
     ],
     words: [
       "Statue of Liberty",
@@ -615,21 +601,21 @@ export const postersConfigs = {
       { start: 32.08, end: 34.12, text: "And rightly so!" },
     ],
     wordTimings: [
-      { start: 9.08, end: 10.6 },
-      { start: 10.6, end: 12.16 },
-      { start: 12.16, end: 13.46 },
-      { start: 13.46, end: 14.76 },
-      { start: 14.76, end: 16.1 },
-      { start: 16.1, end: 17.42 },
-      { start: 17.42, end: 18.96 },
-      { start: 18.96, end: 20.42 },
-      { start: 20.42, end: 21.78 },
-      { start: 21.78, end: 23.04 },
-      { start: 24.58, end: 25.32 },
-      { start: 25.32, end: 28.1 },
-      { start: 28.1, end: 30.4 },
-      { start: 30.4, end: 32.08 },
-      { start: 32.08, end: 34.12 },
+      { start: 9.98, end: 10.54 }, // Birthday
+      { start: 11.4, end: 12.1 }, // Yesterday
+      { start: 12.86, end: 13.42 }, // Gifts
+      { start: 14.18, end: 14.74 }, // Family
+      { start: 15.46, end: 16.059 }, // Friends
+      { start: 16.94, end: 17.4 }, // Party
+      { start: 18.28, end: 18.92 }, // Wonderful
+      { start: 19.62, end: 20.38 }, // Delicious
+      { start: 21.28, end: 21.74 }, // Made
+      { start: 22.64, end: 23.02 }, // Ate
+      { start: 24.56, end: 25.34 }, // Good morning
+      { start: 26.16, end: 28.08 }, // Yeah, it was a great party
+      { start: 29.02, end: 30.4 }, // That was the best part
+      { start: 31.3, end: 32.06 }, // Not at all
+      { start: 32.92, end: 34.12 }, // And rightly so
     ],
     words: [
       "Birthday",
@@ -657,104 +643,119 @@ export const postersConfigs = {
     videoFile: videoFile4,
     captions: [
       {
-        start: 0.2,
-        end: 4.76,
-        text: "Page 28, unit four vocabulary. Listen and repeat.",
+        start: 0.24,
+        end: 5.5,
+        text: "Page 28. Conversation. Listen and read, then say.",
       },
       {
-        start: 4.76,
-        end: 8.52,
-        text: "Find the words and expressions in the conversation above.",
+        start: 6.58,
+        end: 11.16,
+        text: "I'm so glad we went on a picnic today. Let's take a picture before we leave.",
       },
-      { start: 8.52, end: 9.68, text: "Picnic." },
-      { start: 9.68, end: 10.96, text: "Cousin." },
-      { start: 10.96, end: 12.36, text: "Grass." },
-      { start: 12.36, end: 13.6, text: "Baby." },
-      { start: 13.6, end: 14.96, text: "Glad." },
-      { start: 14.96, end: 16.38, text: "Taller." },
-      { start: 16.38, end: 17.68, text: "Shorter." },
-      { start: 17.68, end: 19.36, text: "Youngest." },
-      { start: 19.36, end: 20.64, text: "Leave." },
-      { start: 20.64, end: 21.96, text: "Today." },
-      { start: 21.96, end: 23.32, text: "Over." },
-      { start: 24.36, end: 25.08, text: "I forgot." },
-      { start: 25.08, end: 26.32, text: "Hey." },
-      { start: 26.32, end: 27.72, text: "What are you doing?" },
-      { start: 27.72, end: 29.48, text: "A blast." },
-      { start: 29.48, end: 31.42, text: "It sure does!" },
+      {
+        start: 11.94,
+        end: 15.02,
+        text: "I forgot. But is that your cousin Tom?",
+      },
+      {
+        start: 15.52,
+        end: 22.24,
+        text: "Yes, they're both my cousins. The taller one is my cousin Tony. The shorter one is my cousin Angela.",
+      },
+      {
+        start: 22.9,
+        end: 24.52,
+        text: "Hey! What are you doing?",
+      },
+      {
+        start: 25.18,
+        end: 28.9,
+        text: "I'm just taking pictures. This picnic has been a blast.",
+      },
+      {
+        start: 29.6,
+        end: 31.54,
+        text: "Who's that over there in the grass?",
+      },
+      {
+        start: 32.18,
+        end: 35.66,
+        text: "That's my baby cousin Joy. She's the youngest of my cousins.",
+      },
+      {
+        start: 36.7,
+        end: 38.78,
+        text: "It looks like Joy has made a new friend.",
+      },
+      {
+        start: 39.16,
+        end: 40.52,
+        text: "It sure does!",
+      },
     ],
     clickableAreas: [
-      // 1: l=17.9 t=10.1 w=18.7 h=9.1
       {
         x1: 17.9,
         y1: 10.1,
         x2: 36.6,
         y2: 19.2,
-        slice: { startFrom: 4.76, stopAt: 8.52 },
+        slice: { startFrom: 6.58, stopAt: 11.16 },
       },
-      // 2: l=37.3 t=19.8 w=14.2 h=6.8
       {
         x1: 37.3,
         y1: 19.8,
         x2: 51.5,
         y2: 26.6,
-        slice: { startFrom: 4.76, stopAt: 8.52 },
+        slice: { startFrom: 11.94, stopAt: 15.02 },
       },
-      // 3: l=15.6 t=40.7 w=24.7 h=9
       {
         x1: 15.6,
         y1: 40.7,
         x2: 40.3,
         y2: 49.7,
-        slice: { startFrom: 19.36, stopAt: 20.64 },
+        slice: { startFrom: 15.52, stopAt: 22.24 },
       },
-      // 4: l=56.3 t=13   w=20   h=4.4
       {
         x1: 56.3,
         y1: 13,
         x2: 76.3,
         y2: 17.4,
-        slice: { startFrom: 19.36, stopAt: 20.64 },
+        slice: { startFrom: 22.9, stopAt: 24.52 },
       },
-      // 5: l=68.7 t=43.3 w=20.4 h=6.5
       {
         x1: 68.7,
         y1: 43.3,
         x2: 89.1,
         y2: 49.8,
-        slice: { startFrom: 21.96, stopAt: 23.32 },
+        slice: { startFrom: 25.18, stopAt: 28.9 },
       },
-      // 6: l=18.1 t=52.3 w=25.6 h=4.5
       {
         x1: 18.1,
         y1: 52.3,
         x2: 43.7,
         y2: 56.8,
-        slice: { startFrom: 14.96, stopAt: 16.38 },
+        slice: { startFrom: 29.6, stopAt: 31.54 },
       },
-      // 7: l=26.6 t=85.2 w=24.5 h=6.47
       {
         x1: 26.6,
         y1: 85.2,
         x2: 51.1,
         y2: 91.67,
-        slice: { startFrom: 16.38, stopAt: 17.68 },
+        slice: { startFrom: 32.18, stopAt: 35.66 },
       },
-      // 8: l=56.9 t=53.7 w=28.5 h=4.6
       {
         x1: 56.9,
         y1: 53.7,
         x2: 85.4,
         y2: 58.3,
-        slice: { startFrom: 17.68, stopAt: 19.36 },
+        slice: { startFrom: 36.7, stopAt: 38.78 },
       },
-      // 9: l=75.3 t=85.8 w=11   h=4
       {
         x1: 75.3,
         y1: 85.8,
         x2: 86.3,
         y2: 89.8,
-        slice: { startFrom: 24.36, stopAt: 25.08 },
+        slice: { startFrom: 39.16, stopAt: 40.52 },
       },
     ],
   },
@@ -792,22 +793,22 @@ export const postersConfigs = {
       { start: 29.48, end: 31.42, text: "It sure does!" },
     ],
     wordTimings: [
-      { start: 8.52, end: 9.68 },
-      { start: 9.68, end: 10.96 },
-      { start: 10.96, end: 12.36 },
-      { start: 12.36, end: 13.6 },
-      { start: 13.6, end: 14.96 },
-      { start: 14.96, end: 16.38 },
-      { start: 16.38, end: 17.68 },
-      { start: 17.68, end: 19.36 },
-      { start: 19.36, end: 20.64 },
-      { start: 20.64, end: 21.96 },
-      { start: 21.96, end: 23.32 },
-      { start: 24.36, end: 25.08 },
-      { start: 25.08, end: 26.32 },
-      { start: 26.32, end: 27.72 },
-      { start: 27.72, end: 29.48 },
-      { start: 29.48, end: 31.42 },
+      { start: 9.1, end: 9.64 }, // Picnic
+      { start: 10.4, end: 10.9 }, // Cousin
+      { start: 11.7, end: 12.32 }, // Grass
+      { start: 13.08, end: 13.54 }, // Baby
+      { start: 14.36, end: 14.92 }, // Glad
+      { start: 15.78, end: 16.32 }, // Taller
+      { start: 17.14, end: 17.62 }, // Shorter
+      { start: 18.64, end: 19.34 }, // Youngest
+      { start: 20.1, end: 20.58 }, // Leave
+      { start: 21.38, end: 21.88 }, // Today
+      { start: 22.88, end: 23.28 }, // Over
+      { start: 24.36, end: 25.04 }, // I forgot
+      { start: 25.98, end: 26.3 }, // Hey
+      { start: 26.82, end: 27.72 }, // What are you doing
+      { start: 28.58, end: 29.46 }, // A blast
+      { start: 30.2, end: 31.42 }, // It sure does
     ],
     words: [
       "Picnic",
@@ -987,22 +988,22 @@ export const postersConfigs = {
       { start: 32.28, end: 33.72, text: "That sounds pretty bad..." },
     ],
     wordTimings: [
-      { start: 9.66, end: 10.12 },
-      { start: 10.12, end: 11.22 },
-      { start: 11.22, end: 12.66 },
-      { start: 12.66, end: 14.06 },
-      { start: 14.06, end: 15.38 },
-      { start: 15.38, end: 16.78 },
-      { start: 16.78, end: 18.14 },
-      { start: 19.16, end: 19.94 },
-      { start: 19.94, end: 21.32 },
-      { start: 22.36, end: 22.96 },
-      { start: 22.96, end: 24.36 },
-      { start: 24.36, end: 25.86 },
-      { start: 26.9, end: 27.46 },
-      { start: 27.46, end: 29.26 },
-      { start: 30.42, end: 31.24 },
-      { start: 32.28, end: 33.72 },
+      { start: 9.66, end: 10.08 }, // Stomach
+      { start: 10.86, end: 11.18 }, // Head
+      { start: 12.14, end: 12.62 }, // Stone
+      { start: 13.58, end: 14.0 }, // Back
+      { start: 14.88, end: 15.3 }, // Flu
+      { start: 16.32, end: 16.72 }, // Water
+      { start: 17.7, end: 18.08 }, // Bed
+      { start: 19.22, end: 19.88 }, // Spoiled
+      { start: 20.76, end: 21.28 }, // Swimming
+      { start: 22.34, end: 22.92 }, // Hurts
+      { start: 23.86, end: 24.28 }, // Drink
+      { start: 25.34, end: 25.82 }, // Stay
+      { start: 26.9, end: 27.42 }, // Awful
+      { start: 28.4, end: 29.24 }, // What's the matter?
+      { start: 30.4, end: 31.22 }, // What's wrong?
+      { start: 32.259, end: 33.72 }, // That sounds pretty bad
     ],
     words: [
       "Stomach",
@@ -1025,10 +1026,12 @@ export const postersConfigs = {
   },
 
   // ===================== PAGE 11 — Unit 6 Conversation =====================
+
   page11: {
     image: page11Img,
     mainSound: mainSound6,
     videoFile: videoFile6,
+
     captions: [
       {
         start: 0.26,
@@ -1047,8 +1050,13 @@ export const postersConfigs = {
       },
       {
         start: 15.96,
+        end: 18.44,
+        text: "Okay, dear. You should wake up earlier.",
+      },
+      {
+        start: 18.74,
         end: 20.46,
-        text: "Okay, dear. You should wake up earlier. What's this, John?",
+        text: "What's this, John?",
       },
       {
         start: 20.66,
@@ -1060,13 +1068,21 @@ export const postersConfigs = {
         end: 30.66,
         text: "Aren't you forgetting something else?",
       },
-      { start: 30.86, end: 32.0, text: "What, Mom?" },
+      {
+        start: 30.86,
+        end: 32.0,
+        text: "What, Mom?",
+      },
       {
         start: 32.18,
         end: 36.4,
         text: "You're forgetting your trainers. You should wear your trainers for gym.",
       },
-      { start: 36.6, end: 38.78, text: "Yes, I'll take those too." },
+      {
+        start: 36.6,
+        end: 38.78,
+        text: "Yes, I'll take those too.",
+      },
       {
         start: 38.98,
         end: 44.0,
@@ -1077,10 +1093,14 @@ export const postersConfigs = {
         end: 51.18,
         text: "Oh, yeah, that's right. I can't believe I forgot. Thanks, Mom. I have everything now, and I'm ready for school.",
       },
-      { start: 51.38, end: 52.44, text: "Have a good day at school." },
+      {
+        start: 51.38,
+        end: 52.44,
+        text: "Have a good day at school.",
+      },
     ],
+
     clickableAreas: [
-      // 1:  l=15    t=11.1 w=24.9 h=7.3
       {
         x1: 15,
         y1: 11.1,
@@ -1088,7 +1108,6 @@ export const postersConfigs = {
         y2: 18.4,
         slice: { startFrom: 5.78, stopAt: 10.8 },
       },
-      // 2:  l=26.5  t=20.6 w=21   h=9.4
       {
         x1: 26.5,
         y1: 20.6,
@@ -1096,71 +1115,62 @@ export const postersConfigs = {
         y2: 30.0,
         slice: { startFrom: 11.0, stopAt: 15.76 },
       },
-      // 3:  l=19.2  t=45.9 w=28.6 h=4.7
       {
         x1: 19.2,
         y1: 45.9,
         x2: 47.8,
         y2: 50.6,
-        slice: { startFrom: 15.96, stopAt: 20.46 },
+        slice: { startFrom: 15.96, stopAt: 18.44 },
       },
-      // 4:  l=53.4  t=14.1 w=14   h=4.1
       {
         x1: 53.4,
         y1: 14.1,
         x2: 67.4,
         y2: 18.2,
-        slice: { startFrom: 20.66, stopAt: 28.0 },
+        slice: { startFrom: 18.74, stopAt: 20.46 },
       },
-      // 5:  l=62.8  t=19.6 w=21.9 h=11.9
       {
         x1: 62.8,
         y1: 19.6,
         x2: 84.7,
         y2: 31.5,
-        slice: { startFrom: 28.16, stopAt: 30.66 },
+        slice: { startFrom: 20.66, stopAt: 28.0 },
       },
-      // 6:  l=15.5  t=52.9 w=27.7 h=4.66
       {
         x1: 15.5,
         y1: 52.9,
         x2: 43.2,
         y2: 57.56,
-        slice: { startFrom: 30.86, stopAt: 32.0 },
+        slice: { startFrom: 28.16, stopAt: 30.66 },
       },
-      // 7:  l=34.6  t=59   w=10.8 h=4.2
       {
         x1: 34.6,
         y1: 59,
         x2: 45.4,
         y2: 63.2,
-        slice: { startFrom: 32.18, stopAt: 36.4 },
+        slice: { startFrom: 30.86, stopAt: 32.0 },
       },
-      // 8:  l=12.1  t=83.6 w=18.7 h=9.4
       {
         x1: 12.1,
         y1: 83.6,
         x2: 30.8,
         y2: 93.0,
-        slice: { startFrom: 36.6, stopAt: 38.78 },
+        slice: { startFrom: 32.18, stopAt: 36.4 },
       },
-      // 9:  l=31.5  t=88.5 w=16.1 h=4
       {
         x1: 31.5,
         y1: 88.5,
         x2: 47.6,
         y2: 92.5,
-        slice: { startFrom: 38.98, stopAt: 44.0 },
+        slice: { startFrom: 36.6, stopAt: 38.78 },
       },
-      // 10: l=53.5  t=53.5 w=33.5 h=6.5
       {
         x1: 53.5,
         y1: 53.5,
         x2: 87.0,
         y2: 60.0,
-        slice: { startFrom: 44.2, stopAt: 51.18 },
+        slice: { startFrom: 38.98, stopAt: 44.0 },
       },
-      // 11: l=58.9  t=60.9 w=28.4 h=9.3
       {
         x1: 58.9,
         y1: 60.9,
@@ -1168,7 +1178,6 @@ export const postersConfigs = {
         y2: 70.2,
         slice: { startFrom: 44.2, stopAt: 51.18 },
       },
-      // 12: l=54.6  t=88.6 w=21   h=4.3
       {
         x1: 54.6,
         y1: 88.6,
@@ -1204,18 +1213,18 @@ export const postersConfigs = {
       { start: 26.02, end: 28.14, text: "What about these?" },
     ],
     wordTimings: [
-      { start: 9.46, end: 10.62 },
-      { start: 10.62, end: 11.86 },
-      { start: 11.86, end: 13.28 },
-      { start: 13.28, end: 14.46 },
-      { start: 14.46, end: 16.04 },
-      { start: 16.04, end: 17.32 },
-      { start: 17.32, end: 18.62 },
-      { start: 18.62, end: 19.92 },
-      { start: 19.92, end: 21.52 },
-      { start: 22.56, end: 23.74 },
-      { start: 25.06, end: 26.02 },
-      { start: 26.02, end: 28.14 },
+      { start: 9.98, end: 10.56 }, // Science
+      { start: 11.28, end: 11.82 }, // Test
+      { start: 12.48, end: 13.22 }, // Trainers
+      { start: 14.02, end: 14.4 }, // Gym
+      { start: 15.26, end: 16.0 }, // Keys
+      { start: 16.86, end: 17.24 }, // Late
+      { start: 18.14, end: 18.54 }, // Pack
+      { start: 19.48, end: 19.92 }, // Wear
+      { start: 20.36, end: 21.46 }, // All set for school?
+      { start: 22.56, end: 23.72 }, // I'm almost ready
+      { start: 25.02, end: 25.96 }, // Okay, dear
+      { start: 27.0, end: 28.1 }, // What about these?
     ],
     words: [
       "Science",
@@ -1418,22 +1427,22 @@ export const postersConfigs = {
       { start: 38.02, end: 39.04, text: "I was mostly." },
     ],
     wordTimings: [
-      { start: 12.36, end: 13.6 },
-      { start: 13.6, end: 14.26 },
-      { start: 14.26, end: 15.36 },
-      { start: 15.36, end: 16.72 },
-      { start: 16.72, end: 18.26 },
-      { start: 18.26, end: 19.62 },
-      { start: 19.62, end: 21.2 },
-      { start: 21.2, end: 23.68 },
-      { start: 23.68, end: 25.16 },
-      { start: 25.16, end: 25.9 },
-      { start: 25.9, end: 27.16 },
-      { start: 28.22, end: 29.28 },
-      { start: 29.28, end: 31.56 },
-      { start: 32.92, end: 34.26 },
-      { start: 35.46, end: 36.72 },
-      { start: 38.02, end: 39.04 },
+      { start: 12.34, end: 12.78 }, // Dream
+      { start: 13.58, end: 14.18 }, // Alligator
+      { start: 14.98, end: 15.32 }, // Rock
+      { start: 16.14, end: 16.7 }, // Pond
+      { start: 17.54, end: 18.22 }, // Frogs
+      { start: 19.04, end: 19.58 }, // Song
+      { start: 20.48, end: 21.16 }, // Strange
+      { start: 22.16, end: 22.7 }, // Scary
+      { start: 23.66, end: 24.3 }, // Chasing
+      { start: 25.2, end: 25.86 }, // Stumbled
+      { start: 26.68, end: 27.12 }, // Guess
+      { start: 28.26, end: 29.26 }, // I don't like them
+      { start: 30.2, end: 31.54 }, // In the middle of nowhere
+      { start: 32.9, end: 34.24 }, // What happened next
+      { start: 35.44, end: 36.66 }, // Oh my
+      { start: 37.98, end: 39.08 }, // I was mostly
     ],
     words: [
       "Dream",
@@ -1605,23 +1614,23 @@ export const postersConfigs = {
       { start: 40.84, end: 41.9, text: "When I grow up" },
     ],
     wordTimings: [
-      { start: 9.54, end: 10.6 },
-      { start: 10.6, end: 11.9 },
-      { start: 11.9, end: 13.64 },
-      { start: 13.64, end: 15.22 },
-      { start: 15.22, end: 16.58 },
-      { start: 16.58, end: 18.1 },
-      { start: 19.2, end: 19.8 },
-      { start: 20.98, end: 21.92 },
-      { start: 21.92, end: 24.18 },
-      { start: 24.18, end: 25.72 },
-      { start: 25.72, end: 27.3 },
-      { start: 29.14, end: 30.52 },
-      { start: 30.52, end: 32.5 },
-      { start: 33.74, end: 34.82 },
-      { start: 34.82, end: 36.92 },
-      { start: 38.16, end: 39.72 },
-      { start: 40.84, end: 41.9 },
+      { start: 9.94, end: 10.58 }, // Library
+      { start: 11.2, end: 11.86 }, // Museum
+      { start: 12.82, end: 13.58 }, // Volleyball
+      { start: 14.46, end: 15.18 }, // Baseball
+      { start: 16.04, end: 16.54 }, // Soccer
+      { start: 17.46, end: 18.04 }, // Grandma
+      { start: 19.18, end: 19.74 }, // Garden
+      { start: 20.94, end: 21.88 }, // Car race
+      { start: 22.82, end: 24.12 }, // Race car driver
+      { start: 24.96, end: 25.68 }, // Remember
+      { start: 26.66, end: 27.28 }, // Visited
+      { start: 29.18, end: 30.52 }, // I know what you mean
+      { start: 31.58, end: 32.46 }, // I sure do
+      { start: 33.72, end: 34.82 }, // Was awesome
+      { start: 35.8, end: 36.92 }, // What did you do?
+      { start: 38.16, end: 39.68 }, // It was unbelievable
+      { start: 40.84, end: 41.9 }, // When I grow up
     ],
     words: [
       "Library,",
@@ -1801,21 +1810,21 @@ export const postersConfigs = {
       { start: 34.02, end: 35.12, text: "I'm really sorry." },
     ],
     wordTimings: [
-      { start: 8.96, end: 10.22 },
-      { start: 10.22, end: 11.92 },
-      { start: 11.92, end: 14.22 },
-      { start: 14.22, end: 14.64 },
-      { start: 14.64, end: 16.04 },
-      { start: 17.06, end: 17.56 },
-      { start: 17.56, end: 19.06 },
-      { start: 19.06, end: 21.52 },
-      { start: 21.52, end: 22.72 },
-      { start: 22.72, end: 24.42 },
-      { start: 25.58, end: 26.6 },
-      { start: 27.9, end: 28.46 },
-      { start: 29.88, end: 31.0 },
-      { start: 32.18, end: 32.72 },
-      { start: 34.02, end: 35.12 },
+      { start: 9.66, end: 10.18 }, // Chores
+      { start: 10.96, end: 11.88 }, // Video games
+      { start: 12.66, end: 13.26 }, // Tomorrow
+      { start: 14.2, end: 14.6 }, // Room
+      { start: 15.64, end: 15.98 }, // Hour
+      { start: 17.04, end: 17.5 }, // Call
+      { start: 18.46, end: 19.02 }, // Bored
+      { start: 20.0, end: 20.56 }, // Finished
+      { start: 21.5, end: 22.06 }, // Together
+      { start: 22.7, end: 24.4 }, // Can you come over to my house?
+      { start: 25.54, end: 26.58 }, // No problem
+      { start: 27.9, end: 28.44 }, // Oh, well
+      { start: 29.86, end: 30.98 }, // Thanks anyway
+      { start: 32.159, end: 32.72 }, // What's up?
+      { start: 34.0, end: 35.12 }, // I'm really sorry
     ],
     words: [
       "Chores,",
@@ -2008,22 +2017,22 @@ export const postersConfigs = {
       { start: 37.34, end: 38.6, text: "You're very welcome." },
     ],
     wordTimings: [
-      { start: 10.52, end: 11.76 },
-      { start: 11.76, end: 12.96 },
-      { start: 12.96, end: 14.8 },
-      { start: 14.8, end: 16.24 },
-      { start: 16.24, end: 17.72 },
-      { start: 17.72, end: 19.28 },
-      { start: 20.3, end: 21.12 },
-      { start: 21.12, end: 22.64 },
-      { start: 23.74, end: 24.2 },
-      { start: 25.3, end: 25.96 },
-      { start: 25.96, end: 27.4 },
-      { start: 27.4, end: 29.42 },
-      { start: 29.42, end: 31.38 },
-      { start: 32.8, end: 33.78 },
-      { start: 35.2, end: 36.22 },
-      { start: 37.34, end: 38.6 },
+      { start: 11.2, end: 11.7 }, // Shirts
+      { start: 12.52, end: 12.9 }, // Rack
+      { start: 13.78, end: 14.78 }, // Checkout counter
+      { start: 15.56, end: 16.18 }, // Dollars
+      { start: 17.04, end: 17.68 }, // Casual
+      { start: 18.62, end: 19.24 }, // Comfortable
+      { start: 20.28, end: 21.06 }, // Particular
+      { start: 21.96, end: 22.6 }, // Size
+      { start: 23.7, end: 24.12 }, // Pay
+      { start: 25.28, end: 25.9 }, // Purchase
+      { start: 26.72, end: 27.4 }, // Wonderful
+      { start: 28.38, end: 29.42 }, // How can I help you?
+      { start: 30.36, end: 31.3 }, // Have you any...
+      { start: 32.82, end: 33.74 }, // I'd like some...
+      { start: 35.2, end: 36.24 }, // I'm here to help
+      { start: 37.34, end: 38.58 }, // You're very welcome
     ],
     words: [
       "Shirts,",

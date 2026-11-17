@@ -121,22 +121,22 @@ const Page6 = ({ openPopup }) => {
   ];
 
   const wordTimingsVoc = [
-    { start: 10.52, end: 11.76 },
-    { start: 11.76, end: 12.96 },
-    { start: 12.96, end: 14.8 },
-    { start: 14.8, end: 16.24 },
-    { start: 16.24, end: 17.72 },
-    { start: 17.72, end: 19.28 },
-    { start: 20.3, end: 21.12 },
-    { start: 21.12, end: 22.64 },
-    { start: 23.74, end: 24.2 },
-    { start: 25.3, end: 25.96 },
-    { start: 25.96, end: 27.4 },
-    { start: 27.4, end: 29.42 },
-    { start: 29.42, end: 31.38 },
-    { start: 32.8, end: 33.78 },
-    { start: 35.2, end: 36.22 },
-    { start: 37.34, end: 38.6 },
+    { start: 11.2, end: 11.7 }, // Shirts
+    { start: 12.52, end: 12.9 }, // Rack
+    { start: 13.78, end: 14.78 }, // Checkout counter
+    { start: 15.56, end: 16.18 }, // Dollars
+    { start: 17.04, end: 17.68 }, // Casual
+    { start: 18.62, end: 19.24 }, // Comfortable
+    { start: 20.28, end: 21.06 }, // Particular
+    { start: 21.96, end: 22.6 }, // Size
+    { start: 23.7, end: 24.12 }, // Pay
+    { start: 25.28, end: 25.9 }, // Purchase
+    { start: 26.72, end: 27.4 }, // Wonderful
+    { start: 28.38, end: 29.42 }, // How can I help you?
+    { start: 30.36, end: 31.3 }, // Have you any...
+    { start: 32.82, end: 33.74 }, // I'd like some...
+    { start: 35.2, end: 36.24 }, // I'm here to help
+    { start: 37.34, end: 38.58 }, // You're very welcome
   ];
 
   const clickableAreas = [

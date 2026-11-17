@@ -118,22 +118,22 @@ const Page6 = ({ openPopup }) => {
   ];
 
   const wordTimingsVoc = [
-    { start: 9.66, end: 10.12 },
-    { start: 10.12, end: 11.22 },
-    { start: 11.22, end: 12.66 },
-    { start: 12.66, end: 14.06 },
-    { start: 14.06, end: 15.38 },
-    { start: 15.38, end: 16.78 },
-    { start: 16.78, end: 18.14 },
-    { start: 19.16, end: 19.94 },
-    { start: 19.94, end: 21.32 },
-    { start: 22.36, end: 22.96 },
-    { start: 22.96, end: 24.36 },
-    { start: 24.36, end: 25.86 },
-    { start: 26.9, end: 27.46 },
-    { start: 27.46, end: 29.26 },
-    { start: 30.42, end: 31.24 },
-    { start: 32.28, end: 33.72 },
+    { start: 9.66, end: 10.08 }, // Stomach
+    { start: 10.86, end: 11.18 }, // Head
+    { start: 12.14, end: 12.62 }, // Stone
+    { start: 13.58, end: 14.0 }, // Back
+    { start: 14.88, end: 15.3 }, // Flu
+    { start: 16.32, end: 16.72 }, // Water
+    { start: 17.7, end: 18.08 }, // Bed
+    { start: 19.22, end: 19.88 }, // Spoiled
+    { start: 20.76, end: 21.28 }, // Swimming
+    { start: 22.34, end: 22.92 }, // Hurts
+    { start: 23.86, end: 24.28 }, // Drink
+    { start: 25.34, end: 25.82 }, // Stay
+    { start: 26.9, end: 27.42 }, // Awful
+    { start: 28.4, end: 29.24 }, // What's the matter?
+    { start: 30.4, end: 31.22 }, // What's wrong?
+    { start: 32.259, end: 33.72 }, // That sounds pretty bad
   ];
 
   const clickableAreas = [

@@ -118,21 +118,21 @@ const Page6 = ({ openPopup }) => {
   ];
 
   const wordTimingsVoc = [
-    { start: 9.08, end: 10.6 },
-    { start: 10.6, end: 12.16 },
-    { start: 12.16, end: 13.46 },
-    { start: 13.46, end: 14.76 },
-    { start: 14.76, end: 16.1 },
-    { start: 16.1, end: 17.42 },
-    { start: 17.42, end: 18.96 },
-    { start: 18.96, end: 20.42 },
-    { start: 20.42, end: 21.78 },
-    { start: 21.78, end: 23.04 },
-    { start: 24.58, end: 25.32 },
-    { start: 25.32, end: 28.1 },
-    { start: 28.1, end: 30.4 },
-    { start: 30.4, end: 32.08 },
-    { start: 32.08, end: 34.12 },
+    { start: 9.98, end: 10.54 }, // Birthday
+    { start: 11.4, end: 12.1 }, // Yesterday
+    { start: 12.86, end: 13.42 }, // Gifts
+    { start: 14.18, end: 14.74 }, // Family
+    { start: 15.46, end: 16.059 }, // Friends
+    { start: 16.94, end: 17.4 }, // Party
+    { start: 18.28, end: 18.92 }, // Wonderful
+    { start: 19.62, end: 20.38 }, // Delicious
+    { start: 21.28, end: 21.74 }, // Made
+    { start: 22.64, end: 23.02 }, // Ate
+    { start: 24.56, end: 25.34 }, // Good morning
+    { start: 26.16, end: 28.08 }, // Yeah, it was a great party
+    { start: 29.02, end: 30.4 }, // That was the best part
+    { start: 31.3, end: 32.06 }, // Not at all
+    { start: 32.92, end: 34.12 }, // And rightly so
   ];
 
   const clickableAreas = [

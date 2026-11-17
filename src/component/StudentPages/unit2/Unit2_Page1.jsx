@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from "react";
 import page_6 from "../../../assets/imgs/pages/Class Book/Right 4 Unit 2 Welcome to the Big Apple Folder/Page 10.png";
-import mainSound from "../../../assets/audio/ClassBook/Grade 4/cd1pg4-conversation-adult-lady-t_1cApuaJF.mp3";
+import mainSound from "../../../assets/audio/ClassBook/Grade 4/cd6pg10-conversation-adult-lady_1yUntrwQ.mp3";
 import vocSound from "../../../assets/audio/ClassBook/Grade 4/cd7pg10-instruction-adult-lady_y7K6Hghf.mp3";
 import AudioWithCaption from "../../AudioWithCaption";
 import audioBtn from "../../../assets/Page 01/Audio btn.svg";
@@ -51,56 +51,54 @@ const Page6 = ({ openPopup }) => {
 
   const captions = [
     {
-      start: 0,
-      end: 6.6,
-      text: "Page four conversation. Listen and read, then say.",
+      start: 0.78,
+      end: 5.84,
+      text: "Page ten. Conversation. Listen and read, then say.",
     },
     {
-      start: 6.6,
-      end: 10.5,
-      text: "Look at my new robot, Sarah. His name is Botboy.",
+      start: 7.28,
+      end: 11.86,
+      text: "Wow, that's the Statue of Liberty. We are really here in New York City.",
     },
     {
-      start: 10.5,
-      end: 15.0,
-      text: "Hello, Botboy. I like your robot, Hansel.",
+      start: 13.0,
+      end: 17.28,
+      text: "I know. It's amazing. Are you going to take a picture, Harley?",
     },
     {
-      start: 15.0,
-      end: 19,
-      text: "Thanks, Sarah. Robots will do many things in the future.",
-    },
-    { start: 19, end: 19.74, text: "Like what?" },
-    {
-      start: 20.82,
-      end: 28,
-      text: "Robots will build buildings. They will drive firetrucks. They will do lots of things.",
-    },
-    { start: 28, end: 31.4, text: "The robots will have a lot of work to do." },
-    {
-      start: 31.8,
-      end: 38.8,
-      text: "Yes, but they won't mind. Robots don't get tired. They're machines after all.",
+      start: 18.36,
+      end: 24.22,
+      text: "I sure am. You two stand over there while I take a picture of you both. Say cheese.",
     },
     {
-      start: 39.02,
-      end: 41.5,
-      text: "Do you think robots will do our homework?",
+      start: 25.26,
+      end: 30.16,
+      text: "I'm really enjoying this trip. Where are you going to go next summer, Helen?",
     },
     {
-      start: 42.5,
-      end: 48.5,
-      text: "Of course. We won't have to do homework anymore. The robots will do it for us.",
+      start: 30.9,
+      end: 33.0,
+      text: "I'm going to visit Japan for a week.",
     },
     {
-      start: 48.98,
-      end: 52.8,
-      text: "How will we learn? We must do our homework.",
+      start: 33.56,
+      end: 38.06,
+      text: "How about you, Stella? Are you still going to Australia next summer?",
     },
     {
-      start: 52.8,
-      end: 58.74,
-      text: "Oh, I didn't think about that. You're right. Well, at least they will clean our rooms.",
+      start: 38.98,
+      end: 50.06,
+      text: "Yes, we're still going next summer. I want to see the kangaroos. I can't wait. I'm going to take lots of pictures to bring back for all of you to see.",
+    },
+    {
+      start: 50.82,
+      end: 53.08,
+      text: "It sounds like it's going to be a nice trip.",
+    },
+    {
+      start: 54.06,
+      end: 58.8,
+      text: "Look, the Statue of Liberty is so tall. I can't believe it.",
     },
   ];
 
@@ -130,22 +128,22 @@ const Page6 = ({ openPopup }) => {
   ];
 
   const wordTimingsVoc = [
-    { start: 10.46, end: 12.22 },
-    { start: 12.22, end: 14.12 },
-    { start: 14.12, end: 15.4 },
-    { start: 15.4, end: 16.62 },
-    { start: 16.62, end: 18.12 },
-    { start: 18.12, end: 19.64 },
-    { start: 19.64, end: 21.0 },
-    { start: 21.0, end: 22.88 },
-    { start: 22.88, end: 24.68 },
-    { start: 24.68, end: 26.22 },
-    { start: 27.54, end: 28.08 },
-    { start: 28.08, end: 29.92 },
-    { start: 29.92, end: 31.92 },
-    { start: 31.92, end: 33.96 },
-    { start: 33.96, end: 35.78 },
-    { start: 36.86, end: 38.18 },
+    { start: 10.9, end: 12.16 }, // Statue of Liberty
+    { start: 13.0, end: 14.08 }, // New York City
+    { start: 14.84, end: 15.34 }, // Picture
+    { start: 16.14, end: 16.52 }, // Summer
+    { start: 17.4, end: 18.06 }, // Japan
+    { start: 19.06, end: 19.54 }, // Visit
+    { start: 20.58, end: 20.92 }, // Week
+    { start: 21.96, end: 22.78 }, // Australia
+    { start: 23.66, end: 24.64 }, // Kangaroos
+    { start: 25.42, end: 26.18 }, // Believe
+    { start: 27.58, end: 28.06 }, // I know
+    { start: 29.04, end: 29.92 }, // I sure am
+    { start: 30.9, end: 31.9 }, // Say cheese
+    { start: 32.78, end: 33.94 }, // Really enjoying
+    { start: 34.94, end: 35.78 }, // How about you
+    { start: 36.88, end: 38.2 }, // I can't believe it
   ];
 
   const clickableAreas = [
@@ -175,42 +173,42 @@ const Page6 = ({ openPopup }) => {
       y1: 22.1,
       x2: 73.6,
       y2: 30.1,
-      slice: { startFrom: captions[8].start, stopAt: captions[8].end },
+      slice: { startFrom: captions[4].start, stopAt: captions[4].end },
     },
     {
       x1: 74,
       y1: 41.6,
       x2: 90.5,
       y2: 45.5,
-      slice: { startFrom: captions[9].start, stopAt: captions[9].end },
+      slice: { startFrom: captions[5].start, stopAt: captions[5].end },
     },
     {
       x1: 9,
       y1: 51.49,
       x2: 35.4,
       y2: 57.36,
-      slice: { startFrom: captions[5].start, stopAt: captions[5].end },
+      slice: { startFrom: captions[6].start, stopAt: captions[6].end },
     },
     {
       x1: 5.37,
       y1: 68.2,
       x2: 50.77,
       y2: 74.57,
-      slice: { startFrom: captions[6].start, stopAt: captions[6].end },
+      slice: { startFrom: captions[7].start, stopAt: captions[7].end },
     },
     {
       x1: 59.17,
       y1: 51.2,
       x2: 81.17,
       y2: 55.57,
-      slice: { startFrom: captions[7].start, stopAt: captions[7].end },
+      slice: { startFrom: captions[8].start, stopAt: captions[8].end },
     },
     {
       x1: 53.127,
       y1: 69.6,
       x2: 90.327,
       y2: 74.1,
-      slice: { startFrom: captions[10].start, stopAt: captions[10].end },
+      slice: { startFrom: captions[9].start, stopAt: captions[9].end },
     },
   ];
 

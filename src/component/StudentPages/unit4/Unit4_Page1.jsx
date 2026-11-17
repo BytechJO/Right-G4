@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from "react";
 import page_6 from "../../../assets/imgs/pages/Class Book/Right 4 Unit 4 Joy Makes a Friend Folder/Page 28.png";
-import mainSound from "../../../assets/audio/ClassBook/Grade 4/cd1pg4-conversation-adult-lady-t_1cApuaJF.mp3";
+import mainSound from "../../../assets/audio/ClassBook/Grade 4/cd19pg28-conversation-adult-lady_19pJeyjD.mp3";
 import vocSound from "../../../assets/audio/ClassBook/Grade 4/cd20pg28-instruction-adult-lady_OHdtIIDe.mp3";
 import AudioWithCaption from "../../AudioWithCaption";
 import audioBtn from "../../../assets/Page 01/Audio btn.svg";
@@ -47,52 +47,76 @@ const Page6 = ({ openPopup }) => {
     }
   }, [activePageId]);
 
-  const captions = [
-    {
-      start: 0.2,
-      end: 4.76,
-      text: "Page 28, unit four vocabulary. Listen and repeat.",
-    },
-    {
-      start: 4.76,
-      end: 8.52,
-      text: "Find the words and expressions in the conversation above.",
-    },
-    { start: 8.52, end: 9.68, text: "Picnic." },
-    { start: 9.68, end: 10.96, text: "Cousin." },
-    { start: 10.96, end: 12.36, text: "Grass." },
-    { start: 12.36, end: 13.6, text: "Baby." },
-    { start: 13.6, end: 14.96, text: "Glad." },
-    { start: 14.96, end: 16.38, text: "Taller." },
-    { start: 16.38, end: 17.68, text: "Shorter." },
-    { start: 17.68, end: 19.36, text: "Youngest." },
-    { start: 19.36, end: 20.64, text: "Leave." },
-    { start: 20.64, end: 21.96, text: "Today." },
-    { start: 21.96, end: 23.32, text: "Over." },
-    { start: 24.36, end: 25.08, text: "I forgot." },
-    { start: 25.08, end: 26.32, text: "Hey." },
-    { start: 26.32, end: 27.72, text: "What are you doing?" },
-    { start: 27.72, end: 29.48, text: "A blast." },
-    { start: 29.48, end: 31.42, text: "It sure does!" },
+  const wordTimingsVoc = [
+    { start: 9.1, end: 9.64 }, // Picnic
+    { start: 10.4, end: 10.9 }, // Cousin
+    { start: 11.7, end: 12.32 }, // Grass
+    { start: 13.08, end: 13.54 }, // Baby
+    { start: 14.36, end: 14.92 }, // Glad
+    { start: 15.78, end: 16.32 }, // Taller
+    { start: 17.14, end: 17.62 }, // Shorter
+    { start: 18.64, end: 19.34 }, // Youngest
+    { start: 20.1, end: 20.58 }, // Leave
+    { start: 21.38, end: 21.88 }, // Today
+    { start: 22.88, end: 23.28 }, // Over
+    { start: 24.36, end: 25.04 }, // I forgot
+    { start: 25.98, end: 26.3 }, // Hey
+    { start: 26.82, end: 27.72 }, // What are you doing
+    { start: 28.58, end: 29.46 }, // A blast
+    { start: 30.2, end: 31.42 }, // It sure does
   ];
 
-  const wordTimingsVoc = [
-    { start: 8.52, end: 9.68 },
-    { start: 9.68, end: 10.96 },
-    { start: 10.96, end: 12.36 },
-    { start: 12.36, end: 13.6 },
-    { start: 13.6, end: 14.96 },
-    { start: 14.96, end: 16.38 },
-    { start: 16.38, end: 17.68 },
-    { start: 17.68, end: 19.36 },
-    { start: 19.36, end: 20.64 },
-    { start: 20.64, end: 21.96 },
-    { start: 21.96, end: 23.32 },
-    { start: 24.36, end: 25.08 },
-    { start: 25.08, end: 26.32 },
-    { start: 26.32, end: 27.72 },
-    { start: 27.72, end: 29.48 },
-    { start: 29.48, end: 31.42 },
+  const captions = [
+    {
+      start: 0.24,
+      end: 5.5,
+      text: "Page 28. Conversation. Listen and read, then say.",
+    },
+    {
+      start: 6.58,
+      end: 11.16,
+      text: "I'm so glad we went on a picnic today. Let's take a picture before we leave.",
+    },
+    {
+      start: 11.94,
+      end: 15.02,
+      text: "I forgot. But is that your cousin Tom?",
+    },
+    {
+      start: 15.52,
+      end: 22.24,
+      text: "Yes, they're both my cousins. The taller one is my cousin Tony. The shorter one is my cousin Angela.",
+    },
+    {
+      start: 22.9,
+      end: 24.52,
+      text: "Hey! What are you doing?",
+    },
+    {
+      start: 25.18,
+      end: 28.9,
+      text: "I'm just taking pictures. This picnic has been a blast.",
+    },
+    {
+      start: 29.6,
+      end: 31.54,
+      text: "Who's that over there in the grass?",
+    },
+    {
+      start: 32.18,
+      end: 35.66,
+      text: "That's my baby cousin Joy. She's the youngest of my cousins.",
+    },
+    {
+      start: 36.7,
+      end: 38.78,
+      text: "It looks like Joy has made a new friend.",
+    },
+    {
+      start: 39.16,
+      end: 40.52,
+      text: "Yes, she has!",
+    },
   ];
 
   const clickableAreas = [
@@ -101,63 +125,63 @@ const Page6 = ({ openPopup }) => {
       y1: 21.2,
       x2: 32.07,
       y2: 27.4,
-      slice: { startFrom: captions[1].start, stopAt: captions[1].end },
+      slice: { startFrom: 6.58, stopAt: 11.16 },
     },
     {
       x1: 32,
       y1: 27.8,
       x2: 49.8,
       y2: 32,
-      slice: { startFrom: captions[1].start, stopAt: captions[1].end },
+      slice: { startFrom: 11.94, stopAt: 15.02 },
     },
     {
       x1: 6.1,
       y1: 41,
       x2: 36.1,
       y2: 47,
-      slice: { startFrom: captions[8].start, stopAt: captions[8].end },
+      slice: { startFrom: 15.52, stopAt: 22.24 },
     },
     {
       x1: 55.1,
       y1: 23,
       x2: 79.1,
       y2: 26.4,
-      slice: { startFrom: captions[8].start, stopAt: captions[8].end },
+      slice: { startFrom: 22.9, stopAt: 24.52 },
     },
     {
       x1: 69.5,
       y1: 42.6,
       x2: 94.9,
       y2: 47.1,
-      slice: { startFrom: captions[9].start, stopAt: captions[9].end },
+      slice: { startFrom: 25.18, stopAt: 28.9 },
     },
     {
       x1: 9.5,
       y1: 48.5,
       x2: 40.9,
       y2: 51.37,
-      slice: { startFrom: captions[5].start, stopAt: captions[5].end },
+      slice: { startFrom: 29.6, stopAt: 31.54 },
     },
     {
       x1: 19.5,
       y1: 69.5,
       x2: 49.3,
       y2: 73.97,
-      slice: { startFrom: captions[6].start, stopAt: captions[6].end },
+      slice: { startFrom: 32.18, stopAt: 35.66 },
     },
     {
       x1: 55.6,
       y1: 49.5,
       x2: 90.1,
       y2: 52.5,
-      slice: { startFrom: captions[7].start, stopAt: captions[7].end },
+      slice: { startFrom: 36.7, stopAt: 38.78 },
     },
     {
       x1: 77.6,
       y1: 69.8,
       x2: 90.8,
       y2: 72.8,
-      slice: { startFrom: captions[10].start, stopAt: captions[10].end },
+      slice: { startFrom: 39.16, stopAt: 40.52 },
     },
   ];
 
@@ -228,7 +252,7 @@ const Page6 = ({ openPopup }) => {
           viewBox="0 0 90 90"
           onClick={(e) => {
             e.stopPropagation();
-            stopCurrent() ;
+            stopCurrent();
             openPopup(
               "audio",
               <div

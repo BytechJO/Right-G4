@@ -125,22 +125,22 @@ const Page6 = ({ openPopup }) => {
   ];
 
   const wordTimingsVoc = [
-    { start: 12.36, end: 13.6 },
-    { start: 13.6, end: 14.26 },
-    { start: 14.26, end: 15.36 },
-    { start: 15.36, end: 16.72 },
-    { start: 16.72, end: 18.26 },
-    { start: 18.26, end: 19.62 },
-    { start: 19.62, end: 21.2 },
-    { start: 21.2, end: 23.68 },
-    { start: 23.68, end: 25.16 },
-    { start: 25.16, end: 25.9 },
-    { start: 25.9, end: 27.16 },
-    { start: 28.22, end: 29.28 },
-    { start: 29.28, end: 31.56 },
-    { start: 32.92, end: 34.26 },
-    { start: 35.46, end: 36.72 },
-    { start: 38.02, end: 39.04 },
+    { start: 12.34, end: 12.78 }, // Dream
+    { start: 13.58, end: 14.18 }, // Alligator
+    { start: 14.98, end: 15.32 }, // Rock
+    { start: 16.14, end: 16.7 }, // Pond
+    { start: 17.54, end: 18.22 }, // Frogs
+    { start: 19.04, end: 19.58 }, // Song
+    { start: 20.48, end: 21.16 }, // Strange
+    { start: 22.16, end: 22.7 }, // Scary
+    { start: 23.66, end: 24.3 }, // Chasing
+    { start: 25.2, end: 25.86 }, // Stumbled
+    { start: 26.68, end: 27.12 }, // Guess
+    { start: 28.26, end: 29.26 }, // I don't like them
+    { start: 30.2, end: 31.54 }, // In the middle of nowhere
+    { start: 32.9, end: 34.24 }, // What happened next
+    { start: 35.44, end: 36.66 }, // Oh my
+    { start: 37.98, end: 39.08 }, // I was mostly
   ];
 
   const clickableAreas = [

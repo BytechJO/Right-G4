@@ -111,25 +111,24 @@ const Page6 = ({ openPopup }) => {
   ];
 
   const wordTimingsVoc = [
-    { start: 10.18, end: 10.8 },
-    { start: 10.8, end: 12.2 },
-    { start: 12.2, end: 13.66 },
-    { start: 13.66, end: 15.16 },
-    { start: 15.16, end: 16.64 },
-    { start: 16.64, end: 18.04 },
-    { start: 18.04, end: 19.68 },
-    { start: 19.68, end: 21.96 },
-    { start: 21.96, end: 22.36 },
-    { start: 22.36, end: 23.84 },
-    { start: 25.1, end: 26.22 },
-    { start: 27.3, end: 28.1 },
-    { start: 29.22, end: 29.8 },
-    { start: 30.94, end: 31.78 },
-    { start: 32.94, end: 33.78 },
-    { start: 33.78, end: 35.5 },
-    { start: 35.5, end: 37.16 },
+    { start: 10.16, end: 10.76 }, // Robot
+    { start: 11.44, end: 12.18 }, // Buildings
+    { start: 12.8, end: 13.62 }, // Machines
+    { start: 14.46, end: 15.14 }, // Homework
+    { start: 16.0, end: 16.58 }, // Rooms
+    { start: 17.5, end: 18.0 }, // Build
+    { start: 18.94, end: 19.6 }, // Drive
+    { start: 20.5, end: 20.98 }, // Learn
+    { start: 21.94, end: 22.3 }, // Think
+    { start: 23.26, end: 23.84 }, // Clean
+    { start: 25.1, end: 26.16 }, // I like your
+    { start: 27.28, end: 28.1 }, // Like what?
+    { start: 29.2, end: 29.78 }, // Thanks
+    { start: 30.92, end: 31.78 }, // Won't mind
+    { start: 32.94, end: 33.76 }, // After all
+    { start: 34.6, end: 35.48 }, // Of course
+    { start: 36.32, end: 37.18 }, // At least
   ];
-
   const clickableAreas = [
     {
       x1: 10.37,
@@ -509,8 +508,7 @@ const Page6 = ({ openPopup }) => {
                       "Of course!",
                       "at least",
                     ]}
-                  pageId="unit1-page4-vocabulary-audio"
-
+                    pageId="unit1-page4-vocabulary-audio"
                   />
                 </div>,
               );

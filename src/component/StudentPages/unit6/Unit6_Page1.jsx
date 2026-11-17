@@ -68,7 +68,7 @@ const Page6 = ({ openPopup }) => {
       end: 18.44,
       text: "Okay, dear. You should wake up earlier.",
     },
-     {
+    {
       start: 18.74,
       end: 20.46,
       text: "What's this, John?",
@@ -121,18 +121,18 @@ const Page6 = ({ openPopup }) => {
   ];
 
   const wordTimingsVoc = [
-    { start: 9.46, end: 10.62 },
-    { start: 10.62, end: 11.86 },
-    { start: 11.86, end: 13.28 },
-    { start: 13.28, end: 14.46 },
-    { start: 14.46, end: 16.04 },
-    { start: 16.04, end: 17.32 },
-    { start: 17.32, end: 18.62 },
-    { start: 18.62, end: 19.92 },
-    { start: 19.92, end: 21.52 },
-    { start: 22.56, end: 23.74 },
-    { start: 25.06, end: 26.02 },
-    { start: 26.02, end: 28.14 },
+    { start: 9.98, end: 10.56 }, // Science
+    { start: 11.28, end: 11.82 }, // Test
+    { start: 12.48, end: 13.22 }, // Trainers
+    { start: 14.02, end: 14.4 }, // Gym
+    { start: 15.26, end: 16.0 }, // Keys
+    { start: 16.86, end: 17.24 }, // Late
+    { start: 18.14, end: 18.54 }, // Pack
+    { start: 19.48, end: 19.92 }, // Wear
+    { start: 20.36, end: 21.46 }, // All set for school?
+    { start: 22.56, end: 23.72 }, // I'm almost ready
+    { start: 25.02, end: 25.96 }, // Okay, dear
+    { start: 27.0, end: 28.1 }, // What about these?
   ];
 
   const clickableAreas = [
@@ -263,17 +263,14 @@ const Page6 = ({ openPopup }) => {
     setHoveredAreaIndex((prev) => (prev === index ? null : prev));
   };
 
-
-
   return (
- <div
-  data-page-scope="unit6_Unit6_Page1"
-  role="group"
-  aria-label="Unit 6 page with activity launchers"
-  className="page1-img-wrapper"
-  style={{ backgroundImage: `url(${page_6})` }}
-
->
+    <div
+      data-page-scope="unit6_Unit6_Page1"
+      role="group"
+      aria-label="Unit 6 page with activity launchers"
+      className="page1-img-wrapper"
+      style={{ backgroundImage: `url(${page_6})` }}
+    >
       <style>{`[data-page-scope="unit6_Unit6_Page1"] :focus-visible {outline:3px solid #2563eb;outline-offset:3px;border-radius:6px;}`}</style>
 
       {/* Main Audio Button */}
@@ -505,8 +502,7 @@ const Page6 = ({ openPopup }) => {
           }}
           onClick={(e) => {
             e.stopPropagation();
-      
-            
+
             playSlice(area.slice, index);
           }}
           onMouseEnter={(e) => handleMouseEnter(e, index)}
