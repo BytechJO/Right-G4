@@ -212,11 +212,11 @@ const WRONG_BADGE_TEXT = "#ffffff";
 const captions = [
   {
     start: 0.26,
-    end: 9.32,
+    end: 9.22,
     text: "Page 33, write activities. Exercise E. Listen, read, and write check or X.",
   },
   {
-    start: 9.32,
+    start: 10.04,
     end: 15.32,
     text: "My mom is taller than my dad. Dad is younger than my Uncle George.",
   },
@@ -680,7 +680,7 @@ export default function CB_ListenReadWriteTF_QE() {
             pageId="sb_unit4_page6_q1"
             src={sound}
             captions={captions}
-            stopAtSecond={6}
+            stopAtSecond={9.7}
           />
         </div>
 

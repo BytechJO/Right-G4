@@ -24,7 +24,7 @@ import React, { useState, useRef } from "react";
 import ValidationAlert from "../../Popup/ValidationAlert";
 import QuestionAudioPlayer from "../../QuestionAudioPlayer";
 
-import sound from "../../../assets/audio/ClassBook/Grade 4/cd5pg8-instruction1-adult-lady_YJxh5Hg5.mp3";
+import sound from "../../../assets/audio/ClassBook/Grade 4/cd24pg33-instruction2-adult-lady_GMYCmS75.mp3";
 
 function useExerciseListening(pageId) {
   const coordinator = useAudio();
@@ -162,38 +162,38 @@ const WRONG_BADGE_TEXT = "#ffffff";
 const captions = [
   {
     start: 0.26,
-    end: 5.84,
-    text: "Page eight, write activities, exercise C. Listen, read, and number.",
+    end: 6.92,
+    text: "Page 33. Write activities. Exercise G. Listen, read, and circle",
   },
   {
-    start: 7.36,
-    end: 10.48,
-    text: "Tim will visit the new Museum of Inventions tomorrow.",
+    start: 8.16,
+    end: 9.2,
+    text: "Smallest",
   },
   {
-    start: 10.48,
-    end: 13.52,
-    text: "He will take his little brother and friend with him.",
+    start: 9.48,
+    end: 10.5,
+    text: "healthier",
   },
   {
-    start: 13.52,
-    end: 18.56,
-    text: "They will take a bus at eight o'clock and arrive at the museum at nine o'clock.",
+    start: 10.9,
+    end: 12.2,
+    text: "kindest",
   },
   {
-    start: 18.56,
-    end: 21.92,
-    text: "Tim will pack a lunch in case they get hungry.",
+    start: 12.54,
+    end: 13.5,
+    text: "fatter",
   },
   {
-    start: 21.92,
-    end: 28.0,
-    text: "He will have to remember to take his camera with him so he can take pictures in the museum.",
+    start: 13.84,
+    end: 14.8,
+    text: "thinnest",
   },
   {
-    start: 28.0,
-    end: 32.68,
-    text: "Tim is certain they will have a lot of fun at the museum tomorrow.",
+    start: 15.16,
+    end: 15.86,
+    text: "braver",
   },
 ];
 
@@ -493,7 +493,7 @@ export default function CB_ListenReadCircle_QG() {
               pageId="sb_unit4_page6_q3"
               src={sound}
               captions={captions}
-              stopAtSecond={6}
+              stopAtSecond={7.5}
             />
           </div>
 

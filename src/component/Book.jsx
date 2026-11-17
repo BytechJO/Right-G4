@@ -44,8 +44,12 @@ import WorkBookNavigator from "./WorkBookPages/WorkBookNavigator";
 // import { postersVocabPages } from "./BookData/postersVocabPages";
 // import PosterVocabNavigator from "./PostersVocabPages/PosterVocabNavigator";
 import TeacherBook from "./TeacherBookPages/TeacherBook";
+import { getScormLaunchLocation, saveScormLocation, trackScormPageVisits } from "../scorm.js";
 const BOOK_TABS = new Set(["student", "work", "teacher", "flash"]);
 const getInitialActiveTab = () => {
+  const launchLocation = getScormLaunchLocation();
+  if (launchLocation && BOOK_TABS.has(launchLocation.tab)) return launchLocation.tab;
+
   const savedTab = localStorage.getItem("activeTab");
   return BOOK_TABS.has(savedTab) ? savedTab : "student";
 };
@@ -66,7 +70,7 @@ export default function Book() {
   // ===========================================================
 
   const [pageIndex, setPageIndex] = useState(() =>
-    getSavedPageIndex(getInitialActiveTab(), true),
+    getScormLaunchLocation()?.index ?? getSavedPageIndex(getInitialActiveTab(), true),
   );
   const [activeTab, setActiveTab] = useState(() => {
     return localStorage.getItem("activeTab") || "student";
@@ -139,10 +143,18 @@ export default function Book() {
   useEffect(() => {
     localStorage.setItem("activeTab", activeTab);
     localStorage.setItem(`pageIndex-${activeTab}`, String(pageIndex));
+    saveScormLocation(activeTab, pageIndex);
 
     // إزالة المفتاح العام القديم بعد نقله إلى مفتاح القسم الحالي.
     localStorage.removeItem("pageIndex");
   }, [activeTab, pageIndex]);
+
+  useEffect(() => {
+    if (!["student", "work", "teacher"].includes(activeTab)) return;
+    const visiblePages = [pageIndex];
+    if (!isMobile && viewMode === "spread" && pageIndex + 1 < pages.length) visiblePages.push(pageIndex + 1);
+    trackScormPageVisits(activeTab, visiblePages, pages.length);
+  }, [activeTab, pageIndex, isMobile, viewMode, pages.length]);
 
 
   useEffect(() => {
